@@ -1,1 +1,1 @@
-"QuickStart":QuickStart.rest
+"QuickStart":https://github.com/swiftgist/pillar-prototype/wiki/QuickStart.rest
