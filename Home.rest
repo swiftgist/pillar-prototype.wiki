@@ -1,1 +1,12 @@
-Welcome to the pillar-prototype wiki!
+Using Salt for Ceph is not new.  Capturing every facet of deployment and management might be.  To help understand the direction and conventions with this Salt configuration, some documentation is needed.
+
+[QuickStart]
+Although somewhat of an oxymoron considering the amount of information required before one can deploy Ceph, this is the manual method.
+
+[Interview]
+Imagine an interviewer and an admin that wishes to install Ceph.  This dialogue should illustrate why the information is necessary.
+
+[QuickerStart]
+Combining the previous two methods with some automatic discovery to generate mini configurations.  These proposals can be selected in various combinations or simply used as examples.
+
+
