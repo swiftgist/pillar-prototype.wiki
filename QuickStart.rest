@@ -29,6 +29,7 @@ Practically speaking, the term cluster will refer to the Ceph cluster.  The Ceph
 
 The pillar and salt files are located in the ceph subdirectory in their respective trees as shown below
 
+```
  /srv/pillar
  ├── ceph
  │   ├── init.sls
@@ -38,16 +39,21 @@ The pillar and salt files are located in the ceph subdirectory in their respecti
  ├── ceph
  │   └── init.sls
  └── top.sls
+```
 
 The top.sls allow integration with other Salt automation.  The top.sls contains
 
+```
  base:
    '*':
      - ceph
+```
 
 The master_minion.sls defines the name of the minion of the salt-master.  For example,
 
+```
  master_minion: master.ceph
+```
 
 
 The strategy with this Salt configuration is to keep all configurable data in the pillar including the selection of optional or custom state files.  
@@ -66,20 +72,24 @@ Cluster
 The files in /srv/pillar/ceph/cluster are the FQDN of each minion with an 
 sls extension.  For example
 
+```
 /srv/pillar/ceph/cluster
 ├── master.ceph.sls
 ├── data1.ceph.sls
 ├── data2.ceph.sls
 ├── data3.ceph.sls
 └── data4.ceph.sls
+```
 
 The contents of each file are the cluster assignment and role assignment(s).  For example, data1.ceph.sls might contain
 
+```
 cluster: ceph
 roles:
 - admin
 - mon
 - storage
+```
 
 Other roles are igw for iSCSI gateways, rgw for Rados gateways and mds for CephFS.
 
@@ -98,6 +108,7 @@ The first is a file in the same directory named *global.yml*.  The second evalua
 
 The remaining files are shown here.
 
+```
 /srv/pillar/ceph/stack
 ├── ceph
 │   ├── cluster.yml
@@ -114,6 +125,7 @@ The remaining files are shown here.
 │       └── storage.yml
 ├── global.yml
 └── stack.cfg
+```
 
 -----------
 Stack Files
