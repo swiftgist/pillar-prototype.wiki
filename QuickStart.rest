@@ -138,25 +138,30 @@ global.yml
 
 This file defines values for all clusters.  
 
+```
 time_server: salt
 time_service: ntp
+```
 
 cluster.yml
 -----------
 
 This file defines any global values for the entire cluster.
 
+```
 fsid: d719f027-9dbf-30f1-b1ba-a836e36ad0d7
 osd_creation: default
 pool_creation: default
 public_network: 172.16.21.0/24
 cluster_network: 172.16.22.0/24
+```
 
 ceph_conf.yml
 -----------
 
 This file defines the mon_host and mon_initial_members necessary to generate the ceph configuration file.
 
+```
 mon_host:
 - 172.16.21.11
 - 172.16.21.12
@@ -165,26 +170,31 @@ mon_initial_members:
 - data1
 - data2
 - data3
+```
 
 minions/*.ceph.yml
 -----------
 
 These files define specific values depending on the assigned roles.  For a node serving as both a storage node and monitor, the contents are
 
+```
 public_address: 172.16.21.11
 storage:
   data+journals: []
   osds:
   - /dev/vdb
   - /dev/vdc
+```
 
 roles/*.yml
 -----------
 
 These files define the keyrings for each role.  The admin.yml would contain
 
+```
 keyring:
 - admin: AQCuhptXffTYHRAAt2tKEIaZdfYc99iVaCGdyA==
+```
 
 
 
