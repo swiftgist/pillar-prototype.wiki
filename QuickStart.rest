@@ -94,7 +94,7 @@ roles:
 - storage
 ```
 
-Other roles are igw for iSCSI gateways, rgw for Rados gateways and mds for CephFS.
+Other roles are **igw** for iSCSI gateways, **rgw** for Rados gateways and **mds** for CephFS.
 
 -----------
 Stack
