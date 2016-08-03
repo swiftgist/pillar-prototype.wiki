@@ -6,6 +6,7 @@ This guide provides the directory structure and files for configuring the pillar
 
 Note that this directory structure and file contents is not absolute.  Salt only needs the relevant key value data.  
 
+---------
 Prerequisites
 ---------
 You must have the following:
@@ -28,15 +29,15 @@ Practically speaking, the term cluster will refer to the Ceph cluster.  The Ceph
 
 The pillar and salt files are located in the ceph subdirectory in their respective trees as shown below
 
-/srv/pillar
-├── ceph
-│   ├── init.sls
-│   └── master_minion.sls
-└── top.sls
-/srv/salt
-├── ceph
-│   └── init.sls
-└── top.sls
+ /srv/pillar
+ ├── ceph
+ │   ├── init.sls
+ │   └── master_minion.sls
+ └── top.sls
+ /srv/salt
+ ├── ceph
+ │   └── init.sls
+ └── top.sls
 
 The top.sls allow integration with other Salt automation.  The top.sls contains
 
