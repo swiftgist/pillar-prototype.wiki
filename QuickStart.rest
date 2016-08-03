@@ -2,7 +2,7 @@
 QuickStart
 ==========
 
-This guide provides the directory structure and files for configuring the pillar data.  A complete, manual configuration replaces the discovery and configuration stages (aka stage 1 and stage 2).
+This guide provides the directory structure and files for configuring the pillar data.  A manual configuration replaces the discovery and configuration stages (aka stage 1 and stage 2).
 
 Note that this directory structure and file contents is not absolute.  Salt only needs the relevant key value data.  
 
@@ -10,6 +10,7 @@ Note that this directory structure and file contents is not absolute.  Salt only
 Prerequisites
 ---------
 You must have the following:
+
 - one master node
 - four nodes with additional unpartitioned disks
 - any additional nodes 
