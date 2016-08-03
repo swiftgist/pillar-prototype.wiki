@@ -2,18 +2,19 @@
 QuickStart
 ==========
 
-Reference guide.  Manual configuration.
+This guide provides the directory structure and files for configuring the pillar data.  A complete, manual configuration replaces the discovery and configuration stages (aka stage 1 and stage 2).
 
-# Prerequisites
+Note that this directory structure and file contents is not absolute.  Salt only needs the relevant key value data.  
+
+Prerequisites
+---------
 You must have the following:
-* one master node
-* four nodes with additional unpartitioned disks
-* any additional nodes 
-* Salt installed (1 master, all are minions, keys accepted)
+- one master node
+- four nodes with additional unpartitioned disks
+- any additional nodes 
+- Salt installed (1 master, all are minions, keys accepted)
 
-# Clone github repo
-
-*Need these details*
+*clone github... rpm tbd... Need these details*
 
 ==========
 Cluster confusion
