@@ -136,7 +136,7 @@ The remaining files are shown here.
 Stack Files
 -----------
 
-The purpose and content of each file is explained below.
+The purpose and content of each file is explained below.  Note that the ceph subdirectory above refers to the name of the cluster.  That is, the Ceph cluster is named **ceph** by default.
 
 global.yml
 -----------
