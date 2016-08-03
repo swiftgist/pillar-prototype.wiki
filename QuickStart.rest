@@ -104,8 +104,10 @@ The stack directory uses the external pillar functionality provided by the stack
 
 For example, these two lines are from stack.cfg
 
+```
 global.yml
 {{ pillar.get('cluster') }}/cluster.yml
+```
 
 The first is a file in the same directory named *global.yml*.  The second evaluates to *ceph/cluster.yml* for each minion whose cluster value is **ceph** in /srv/pillar/ceph/cluster.
 
