@@ -1,4 +1,6 @@
-= QuickStart
+==========
+QuickStart
+==========
 
 Reference guide.  Manual configuration.
 
@@ -13,7 +15,9 @@ You must have the following:
 
 *Need these details*
 
-= Cluster confusion
+==========
+Cluster confusion
+==========
 
 Both Salt and Ceph use the terminology *cluster* to represent a collection of servers.  With this configuration, only one Salt cluster exists and only one Ceph cluster is supported.  The intent is to support multiple Ceph clusters soon.  
 
@@ -45,13 +49,17 @@ The master_minion.sls defines the name of the minion of the salt-master.  For ex
 
 
 The strategy with this Salt configuration is to keep all configurable data in the pillar including the selection of optional or custom state files.  
-
-= Salt pillar
+ 
+==========
+Salt pillar
+==========
 
 The pillar structure is divided into two directories: /srv/pillar/ceph/cluster
 and /srv/pillar/ceph/stack.
 
-== Cluster
+-----------
+Cluster
+-----------
 
 The files in /srv/pillar/ceph/cluster are the FQDN of each minion with an 
 sls extension.  For example
@@ -73,7 +81,9 @@ roles:
 
 Other roles are igw for iSCSI gateways, rgw for Rados gateways and mds for CephFS.
 
-== Stack
+-----------
+Stack
+-----------
 
 The stack directory uses the external pillar functionality provided by the stack.py module.  The configuration file is /srv/pillar/ceph/stack/stack.cfg.  This file includes other yaml files.  These files may be specified explicitly or rely on pillar data via Jinja to determine filenames.  All files are relative to the directory where the stack.cfg resides.
 
@@ -103,18 +113,22 @@ The remaining files are shown here.
 ├── global.yml
 └── stack.cfg
 
-== Stack Files
+-----------
+Stack Files
+-----------
 
 The purpose and content of each file is explained below.
 
-=== global.yml
+global.yml
+-----------
 
 This file defines values for all clusters.  
 
 time_server: salt
 time_service: ntp
 
-=== cluster.yml
+cluster.yml
+-----------
 
 This file defines any global values for the entire cluster.
 
@@ -124,7 +138,8 @@ pool_creation: default
 public_network: 172.16.21.0/24
 cluster_network: 172.16.22.0/24
 
-=== ceph_conf.yml
+ceph_conf.yml
+-----------
 
 This file defines the mon_host and mon_initial_members necessary to generate the ceph configuration file.
 
@@ -137,7 +152,8 @@ mon_initial_members:
 - data2
 - data3
 
-=== minions/*.ceph.yml
+minions/*.ceph.yml
+-----------
 
 These files define specific values depending on the assigned roles.  For a node serving as both a storage node and monitor, the contents are
 
@@ -148,7 +164,8 @@ storage:
   - /dev/vdb
   - /dev/vdc
 
-=== roles/*.yml
+roles/*.yml
+-----------
 
 These files define the keyrings for each role.  The admin.yml would contain
 
